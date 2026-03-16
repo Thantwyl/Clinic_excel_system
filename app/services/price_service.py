@@ -3,12 +3,7 @@ from app.config import PRICE_FILE
 from app.models import PriceItem
 
 HEADERS = ["Item Code", "Item Name", "Category", "Default Price", "Active"]
-DEFAULT_ITEMS = [
-    ["S001", "Consultation", "Service", 5000, "Yes"],
-    ["I001", "Injection", "Injection", 3000, "Yes"],
-    ["M001", "Paracetamol", "Medicine", 500, "Yes"],
-    ["M002", "Amoxicillin", "Medicine", 1200, "Yes"],
-]
+DEFAULT_ITEMS = [ ]
 
 
 def ensure_price_file() -> None:
